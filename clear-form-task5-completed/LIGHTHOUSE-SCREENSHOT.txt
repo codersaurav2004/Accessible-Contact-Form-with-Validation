@@ -1,0 +1,1 @@
+After deploying, open the live page in Chrome or Edge. Press F12, open Lighthouse, select Accessibility only, run the audit, and save a screenshot showing the Accessibility score as lighthouse.png in this folder. Do not use an invented score.\n
